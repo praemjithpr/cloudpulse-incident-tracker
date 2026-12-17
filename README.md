@@ -68,7 +68,7 @@ npm test
 ```
 
 ## Screenshots / Demo
-> _Add screenshots or a short demo GIF/link here before submission._
+![CloudPulse Dashboard](docs/dashboard.png)
 
 ## Known Limitations
 - **No Authentication / RBAC**: In v1, all users share a single workspace without login or role-based access control.
