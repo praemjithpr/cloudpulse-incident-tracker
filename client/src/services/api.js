@@ -13,6 +13,7 @@ async function request(path, options = {}) {
 }
 
 export const api = {
+  login: (body) => request('/auth/login', { method: 'POST', body: JSON.stringify(body) }),
   getServices: () => request('/services'),
   createService: (body) => request('/services', { method: 'POST', body: JSON.stringify(body) }),
   updateService: (id, body) => request(`/services/${id}`, { method: 'PUT', body: JSON.stringify(body) }),

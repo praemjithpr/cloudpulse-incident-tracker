@@ -9,16 +9,27 @@ const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173' }));
 app.use(express.json());
 
-// Health check route
+// Root & health check routes
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    service: 'CloudPulse API',
+    status: 'running',
+    endpoints: ['/api/health', '/api/services', '/api/incidents']
+  });
+});
+
 app.get('/api/health', (req, res) => {
   res.status(200).json({ status: 'ok', service: 'cloudpulse-api' });
 });
 
 const serviceRoutes = require('./routes/serviceRoutes');
 const incidentRoutes = require('./routes/incidentRoutes');
+const authRoutes = require('./routes/authRoutes');
 
 app.use('/api/services', serviceRoutes);
 app.use('/api/incidents', incidentRoutes);
+app.use('/api/auth', authRoutes);
 
 const { notFound, errorHandler } = require('./middleware/errorMiddleware');
 
