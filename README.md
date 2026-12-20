@@ -92,7 +92,27 @@ npm test
 ```
 
 ## Screenshots
-![CloudPulse Dashboard](docs/dashboard.png)
+
+### Landing & Google Sign-In
+![CloudPulse Login](docs/login.jpg)
+
+### Operations Overview
+![CloudPulse Overview](docs/overview.png)
+
+### Service Registry
+![CloudPulse Services](docs/services.png)
+
+### Incident Management
+![CloudPulse Incidents](docs/incidents.png)
+
+### Reliability Analytics
+![CloudPulse Analytics](docs/analytics.png)
+
+### DevOps Runbooks
+![CloudPulse Runbooks](docs/runbooks.png)
+
+### Workspace Settings & API Connectivity
+![CloudPulse Settings](docs/settings.png)
 
 ## Known Limitations
 - **RBAC**: Single workspace view in v1; role-based permissions (`Admin` / `Viewer`) are planned for v2.
